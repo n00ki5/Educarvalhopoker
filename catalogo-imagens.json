@@ -1,191 +1,462 @@
 {
-  "version": 2,
-  "source_commit": "aec9488dc6b9688062057c3513f5ad0fe974bdc5",
+  "version": 3,
+  "source_commit": "f9050405004dde874310b974d660b035fa05241a",
   "attribution": "Arquivos selecionados pelo titular; sem verificação biométrica ou certificação documental.",
   "items": [
     {
-      "old": "1000113465.jpg",
-      "path": "fotos/eduardo-carvalho-n00ki5-torneio-poker-moletom-mesa.jpg",
-      "category": "Poker presencial",
+      "path": "fotos/profissionais/eventos-ao-vivo/eduardo-carvalho-n00ki5-torneio-poker-moletom-mesa.jpg",
+      "category": "Poker presencial e eventos",
+      "section": "eventos",
       "description": "Registro à mesa, com cartas e fichas; data e evento não confirmados.",
+      "provenance": "nao_verificado",
       "sha": "fab551fcd515ed04d529cbd07babc2c1a2a5bbf9",
-      "size": 305612
+      "size": 305612,
+      "previous_paths": [
+        "fotos/eduardo-carvalho-n00ki5-torneio-poker-moletom-mesa.jpg"
+      ],
+      "original_name": "1000113465.jpg"
     },
     {
-      "old": "Screenshot_20261114_082738_Instagram~2.jpg",
-      "path": "fotos/eduardo-carvalho-n00ki5-poker-mesa-perfil-captura.jpg",
-      "category": "Poker presencial",
+      "path": "fotos/profissionais/eventos-ao-vivo/eduardo-carvalho-n00ki5-poker-mesa-perfil-captura.jpg",
+      "category": "Poker presencial e eventos",
+      "section": "eventos",
       "description": "Captura de um registro de poker presencial, com jogadores e espectadores; evento não confirmado.",
+      "provenance": "captura",
       "sha": "29f6260aa64b991ff091a193aac153e5c48f7910",
-      "size": 193714
+      "size": 193714,
+      "previous_paths": [
+        "fotos/eduardo-carvalho-n00ki5-poker-mesa-perfil-captura.jpg"
+      ],
+      "original_name": "Screenshot_20261114_082738_Instagram~2.jpg"
     },
     {
-      "old": "jogador_concentrado_na_mesa_de_poker.jpeg",
-      "path": "fotos/eduardo-carvalho-n00ki5-poker-mesa-referencia-visual.jpeg",
-      "category": "Referências de tratamento não confirmado",
+      "path": "fotos/profissionais/eventos-ao-vivo/eduardo-carvalho-n00ki5-poker-mesa-referencia-visual.jpeg",
+      "category": "Poker presencial e eventos",
+      "section": "eventos",
       "description": "Retrato à mesa de poker; origem e eventual tratamento não confirmados.",
+      "provenance": "nao_verificado",
       "sha": "67525804356e977125732a4d67ddfe840d278164",
-      "size": 349741
+      "size": 349741,
+      "previous_paths": [
+        "fotos/eduardo-carvalho-n00ki5-poker-mesa-referencia-visual.jpeg"
+      ],
+      "original_name": "jogador_concentrado_na_mesa_de_poker.jpeg"
     },
     {
-      "old": "Screenshot_20261126_004429_Instagram.jpg",
-      "path": "fotos/eduardo-carvalho-n00ki5-selfie-camiseta-preta-instagram.jpg",
-      "category": "Retratos e registros pessoais",
+      "path": "fotos/pessoais/retratos-e-selfies/eduardo-carvalho-n00ki5-selfie-camiseta-preta.jpg",
+      "category": "Retratos pessoais e selfies",
+      "section": "pessoal",
       "description": "Selfie no espelho, com camiseta preta, fornecida pelo titular.",
+      "provenance": "nao_verificado",
       "sha": "2e6cccc02dde0f57a687fed73eab968459554317",
-      "size": 35444
+      "size": 35444,
+      "previous_paths": [
+        "fotos/eduardo-carvalho-n00ki5-selfie-camiseta-preta-instagram.jpg"
+      ],
+      "original_name": "Screenshot_20261126_004429_Instagram.jpg"
     },
     {
-      "old": "Screenshot_20261126_004436_Instagram.jpg",
-      "path": "fotos/eduardo-carvalho-n00ki5-selfie-academia-instagram.jpg",
-      "category": "Retratos e registros pessoais",
+      "path": "fotos/pessoais/academia/eduardo-carvalho-n00ki5-selfie-academia-camiseta-cinza.jpg",
+      "category": "Academia",
+      "section": "academia",
       "description": "Selfie na academia, fornecida pelo titular.",
+      "provenance": "nao_verificado",
       "sha": "396a8bb8aed1045e8023369da10787b6cc459394",
-      "size": 54216
+      "size": 54216,
+      "previous_paths": [
+        "fotos/eduardo-carvalho-n00ki5-selfie-academia-instagram.jpg"
+      ],
+      "original_name": "Screenshot_20261126_004436_Instagram.jpg"
     },
     {
-      "old": "Screenshot_20261126_004742_Instagram.jpg",
-      "path": "fotos/eduardo-carvalho-n00ki5-selfie-historica-captura-2023.jpg",
-      "category": "Retratos e registros pessoais",
+      "path": "fotos/pessoais/retratos-e-selfies/eduardo-carvalho-n00ki5-selfie-regata-cinza-2023.jpg",
+      "category": "Retratos pessoais e selfies",
+      "section": "pessoal",
       "description": "Selfie histórica de regata cinza; publicação de 2023 segundo o registro anterior.",
+      "provenance": "nao_verificado",
       "sha": "91f5e4f7bd30cb2c1c6d2bee2afbe0e9f2d8db42",
-      "size": 65738
+      "size": 65738,
+      "previous_paths": [
+        "fotos/eduardo-carvalho-n00ki5-selfie-historica-captura-2023.jpg"
+      ],
+      "original_name": "Screenshot_20261126_004742_Instagram.jpg"
     },
     {
-      "old": "IMG_20261107_182442_825.jpg",
-      "path": "fotos/eduardo-carvalho-n00ki5-acervo-historico-bicicleta.jpg",
-      "category": "Acervo histórico pessoal",
+      "path": "fotos/pessoais/infancia-e-familia/eduardo-carvalho-n00ki5-infancia-bicicleta.jpg",
+      "category": "Infância e acervo familiar",
+      "section": "historico",
       "description": "Registro de infância com bicicleta, fornecido pelo titular; data da fotografia não confirmada.",
+      "provenance": "registro_historico",
       "sha": "293e8d0aba4fe4f19d431d1acd825256555d4b0b",
-      "size": 154612
+      "size": 154612,
+      "previous_paths": [
+        "fotos/IMG_20261107_182442_978.jpg",
+        "fotos/eduardo-carvalho-n00ki5-acervo-historico-bicicleta.jpg"
+      ],
+      "original_name": "IMG_20261107_182442_825.jpg"
     },
     {
-      "old": "Screenshot_20261112_044630_Gallery~2.jpg",
-      "path": "fotos/eduardo-carvalho-n00ki5-acervo-historico-balanco.jpg",
-      "category": "Acervo histórico pessoal",
+      "path": "fotos/pessoais/infancia-e-familia/eduardo-carvalho-n00ki5-infancia-balanco.jpg",
+      "category": "Infância e acervo familiar",
+      "section": "historico",
       "description": "Registro histórico de infância em ambiente familiar, fornecido pelo titular; data não confirmada.",
+      "provenance": "registro_historico",
       "sha": "cac613c1126570faefe28aa3ea05fcccffff1876",
-      "size": 208323
+      "size": 208323,
+      "previous_paths": [
+        "fotos/eduardo-carvalho-n00ki5-acervo-historico-balanco.jpg"
+      ],
+      "original_name": "Screenshot_20261112_044630_Gallery~2.jpg"
     },
     {
-      "old": "EDU-003_AQUARELA_ROSTO_REALISTA_FUNDO_CLARO_APROVADA.png",
-      "path": "fotos/eduardo-carvalho-n00ki5-ilustracao-aquarela-edu003.png",
-      "category": "Imagens tratadas e ilustrações",
+      "path": "fotos/artes/ilustracoes/eduardo-carvalho-n00ki5-ilustracao-aquarela-edu003.png",
+      "category": "Ilustrações e avatares",
+      "section": "ilustracoes",
       "description": "Ilustração em aquarela identificada no arquivo como EDU-003; não é fotografia documental.",
+      "provenance": "ilustracao",
       "sha": "1eb102d084d577c5520e81d9577d3c50c1e29c6a",
-      "size": 2946571
+      "size": 2946571,
+      "previous_paths": [
+        "fotos/eduardo-carvalho-n00ki5-ilustracao-aquarela-edu003.png"
+      ],
+      "original_name": "EDU-003_AQUARELA_ROSTO_REALISTA_FUNDO_CLARO_APROVADA.png"
     },
     {
-      "old": "EDU-048_VERSAO_TRATADA_PREFERIDA_2026-10-26.png",
-      "path": "fotos/eduardo-carvalho-n00ki5-torneio-poker-versao-tratada-edu048.png",
-      "category": "Imagens tratadas e ilustrações",
+      "path": "fotos/profissionais/eventos-ao-vivo/eduardo-carvalho-n00ki5-torneio-poker-versao-tratada-edu048.png",
+      "category": "Poker presencial e eventos",
+      "section": "eventos",
       "description": "Versão tratada EDU-048, identificada no acervo; não apresentar como original documental.",
+      "provenance": "tratada",
       "sha": "e2a7e35dc1f4d59c90d1322ef7a4cf85ce8164c3",
-      "size": 2226957
+      "size": 2226957,
+      "previous_paths": [
+        "fotos/EDU-048_VERSAO_TRATADA_PREFERIDA_2026-10-26.png",
+        "fotos/eduardo-carvalho-n00ki5-torneio-poker-versao-tratada-edu048.png"
+      ],
+      "original_name": "EDU-048_VERSAO_TRATADA_PREFERIDA_2026-10-26.png"
     },
     {
-      "old": "EDU-051_RIO_POKER_TOUR_MESA_ANTIGA_TRATADA_IA_2026-10-31.png",
-      "path": "fotos/eduardo-carvalho-n00ki5-rio-poker-tour-mesa-tratada-ia-edu051.png",
-      "category": "Imagens tratadas e ilustrações",
+      "path": "fotos/profissionais/eventos-ao-vivo/eduardo-carvalho-n00ki5-rio-poker-tour-mesa-tratada-ia-edu051.png",
+      "category": "Poker presencial e eventos",
+      "section": "eventos",
       "description": "Referência histórica Rio Poker Tour tratada por IA (EDU-051, conforme identificação do arquivo).",
+      "provenance": "tratada_ia",
       "sha": "54fae47767a6210c1b6ca2f47cf0848675f0c13f",
-      "size": 1887405
+      "size": 1887405,
+      "previous_paths": [
+        "fotos/eduardo-carvalho-n00ki5-rio-poker-tour-mesa-tratada-ia-edu051.png"
+      ],
+      "original_name": "EDU-051_RIO_POKER_TOUR_MESA_ANTIGA_TRATADA_IA_2026-10-31.png"
     },
     {
-      "old": "EDU-052_RIO_POKER_TOUR_RETRATO_ANTIGO_TRATADO_IA_2026-10-31.png",
-      "path": "fotos/eduardo-carvalho-n00ki5-rio-poker-tour-retrato-tratado-ia-edu052.png",
-      "category": "Imagens tratadas e ilustrações",
+      "path": "fotos/profissionais/eventos-ao-vivo/eduardo-carvalho-n00ki5-rio-poker-tour-retrato-tratado-ia-edu052.png",
+      "category": "Poker presencial e eventos",
+      "section": "eventos",
       "description": "Retrato histórico Rio Poker Tour tratado por IA (EDU-052, conforme identificação do arquivo).",
+      "provenance": "tratada_ia",
       "sha": "7a4cff3f33251a4d572003566dd228a13e622eba",
-      "size": 2113555
+      "size": 2113555,
+      "previous_paths": [
+        "fotos/EDU-052_RIO_POKER_TOUR_RETRATO_ANTIGO_TRATADO_IA_2026-10-31.png",
+        "fotos/eduardo-carvalho-n00ki5-rio-poker-tour-retrato-tratado-ia-edu052.png"
+      ],
+      "original_name": "EDU-052_RIO_POKER_TOUR_RETRATO_ANTIGO_TRATADO_IA_2026-10-31.png"
     },
     {
-      "old": "foto_academia_edicao_fiel_v1_2x.png",
-      "path": "fotos/eduardo-carvalho-n00ki5-academia-foto-editada.png",
-      "category": "Imagens tratadas e ilustrações",
+      "path": "fotos/pessoais/academia/eduardo-carvalho-n00ki5-academia-foto-editada.png",
+      "category": "Academia",
+      "section": "academia",
       "description": "Imagem de academia identificada como versão editada; método de edição não confirmado.",
+      "provenance": "tratada",
       "sha": "22473be1fafef1ce73199ce190723ea68aa460e2",
-      "size": 915113
+      "size": 915113,
+      "previous_paths": [
+        "fotos/eduardo-carvalho-n00ki5-academia-foto-editada.png"
+      ],
+      "original_name": "foto_academia_edicao_fiel_v1_2x.png"
     },
     {
-      "old": "01_N00KI5_EXPLICA_EDU046_APROVADA.png",
-      "path": "fotos/eduardo-carvalho-n00ki5-capa-n00ki5-explica-analise-maos-edu046.png",
-      "category": "Artes e publicações",
+      "path": "fotos/artes/capas-e-publicacoes/eduardo-carvalho-n00ki5-capa-n00ki5-explica-analise-maos-edu046.png",
+      "category": "Capas e publicações",
+      "section": "capas",
       "description": "Capa de Reel n00ki5 Explica — Análise de Mãos, referência EDU-046.",
+      "provenance": "arte",
       "sha": "cdd336d6ebd8fad45d558863e403aa75522c9c8f",
-      "size": 1887998
+      "size": 1887998,
+      "previous_paths": [
+        "fotos/eduardo-carvalho-n00ki5-capa-n00ki5-explica-analise-maos-edu046.png"
+      ],
+      "original_name": "01_N00KI5_EXPLICA_EDU046_APROVADA.png"
     },
     {
-      "old": "02_N00KI5_EXPLICA_EDU056_APROVADA.png",
-      "path": "fotos/eduardo-carvalho-n00ki5-capa-n00ki5-explica-streaming-edu056.png",
-      "category": "Artes e publicações",
+      "path": "fotos/artes/capas-e-publicacoes/eduardo-carvalho-n00ki5-capa-n00ki5-explica-streaming-edu056.png",
+      "category": "Capas e publicações",
+      "section": "capas",
       "description": "Capa de Reel n00ki5 Explica — Análise de Mãos, referência de streaming EDU-056.",
+      "provenance": "arte",
       "sha": "a169dbb811d493a304d0e1089fce0c9356444081",
-      "size": 1366896
+      "size": 1366896,
+      "previous_paths": [
+        "fotos/eduardo-carvalho-n00ki5-capa-n00ki5-explica-streaming-edu056.png"
+      ],
+      "original_name": "02_N00KI5_EXPLICA_EDU056_APROVADA.png"
     },
     {
-      "old": "03_CASH_GAME_COINPOKER_REFERENCIA_APROVADA.png",
-      "path": "fotos/eduardo-carvalho-n00ki5-capa-cash-game-coinpoker.png",
-      "category": "Artes e publicações",
+      "path": "fotos/artes/capas-e-publicacoes/eduardo-carvalho-n00ki5-capa-cash-game-coinpoker.png",
+      "category": "Capas e publicações",
+      "section": "capas",
       "description": "Capa gráfica Cash Game na CoinPoker, fornecida pelo titular.",
+      "provenance": "arte",
       "sha": "20f93a8a70d30cbb869ad6de1e0202a1b5f59530",
-      "size": 1796499
+      "size": 1796499,
+      "previous_paths": [
+        "fotos/eduardo-carvalho-n00ki5-capa-cash-game-coinpoker.png"
+      ],
+      "original_name": "03_CASH_GAME_COINPOKER_REFERENCIA_APROVADA.png"
     },
     {
-      "old": "SLIDE_08.png",
-      "path": "fotos/eduardo-carvalho-n00ki5-acervo-slide-08.png",
-      "category": "Artes e publicações",
+      "path": "fotos/artes/capas-e-publicacoes/eduardo-carvalho-n00ki5-acervo-slide-08.png",
+      "category": "Capas e publicações",
+      "section": "capas",
       "description": "Arquivo identificado como slide 08; conteúdo individual ainda não inspecionado.",
+      "provenance": "arte",
       "sha": "fb4e0b5fd72de443543dfa64ef5ab34650153116",
-      "size": 1549454
+      "size": 1549454,
+      "previous_paths": [
+        "fotos/eduardo-carvalho-n00ki5-acervo-slide-08.png"
+      ],
+      "original_name": "SLIDE_08.png"
     },
     {
-      "old": "Slide_10_RPT_original.png",
-      "path": "fotos/eduardo-carvalho-n00ki5-acervo-slide-10-rpt.png",
-      "category": "Artes e publicações",
+      "path": "fotos/artes/capas-e-publicacoes/eduardo-carvalho-n00ki5-acervo-slide-10-rpt.png",
+      "category": "Capas e publicações",
+      "section": "capas",
       "description": "Arquivo identificado como slide 10 RPT; conteúdo individual ainda não inspecionado.",
+      "provenance": "arte",
       "sha": "9ed39545150882af9dd150b25a2a1ba81ece929a",
-      "size": 1808832
+      "size": 1808832,
+      "previous_paths": [
+        "fotos/eduardo-carvalho-n00ki5-acervo-slide-10-rpt.png"
+      ],
+      "original_name": "Slide_10_RPT_original.png"
     },
     {
-      "old": "Slide_15.png",
-      "path": "fotos/eduardo-carvalho-n00ki5-acervo-slide-15.png",
-      "category": "Artes e publicações",
+      "path": "fotos/artes/capas-e-publicacoes/eduardo-carvalho-n00ki5-acervo-slide-15.png",
+      "category": "Capas e publicações",
+      "section": "capas",
       "description": "Arquivo identificado como slide 15; conteúdo individual ainda não inspecionado.",
+      "provenance": "arte",
       "sha": "a09ebfec28cc4397e2ed3cbeabc128021b2ea3e2",
-      "size": 1940958
+      "size": 1940958,
+      "previous_paths": [
+        "fotos/eduardo-carvalho-n00ki5-acervo-slide-15.png"
+      ],
+      "original_name": "Slide_15.png"
     },
     {
-      "old": "file_000000002294820e98776811be686986.png",
-      "path": "fotos/eduardo-carvalho-n00ki5-acervo-referencia-01.png",
-      "category": "Referências de tratamento não confirmado",
-      "description": "Imagem fornecida para o acervo; classificação visual e procedência pendentes.",
+      "path": "fotos/profissionais/retratos-e-streaming/eduardo-carvalho-n00ki5-retrato-escritorio-luminaria-maleta.png",
+      "category": "Retratos e streaming",
+      "section": "retratos",
+      "description": "Retrato em ambiente de trabalho, com óculos, luminária e maleta; origem e tratamento não confirmados.",
+      "provenance": "nao_verificado",
       "sha": "0e403b08cd14af0b7a71a545903d6978e8dfaf65",
-      "size": 2204296
+      "size": 2204296,
+      "previous_paths": [
+        "fotos/eduardo-carvalho-n00ki5-acervo-referencia-01.png"
+      ],
+      "original_name": "file_000000002294820e98776811be686986.png"
     },
     {
-      "old": "file_000000008f8c820eba2b1274d98c61c0.png",
-      "path": "fotos/eduardo-carvalho-n00ki5-acervo-referencia-03.png",
-      "category": "Referências de tratamento não confirmado",
-      "description": "Imagem fornecida para o acervo; classificação visual e procedência pendentes.",
+      "path": "fotos/profissionais/retratos-e-streaming/eduardo-carvalho-n00ki5-retrato-oculos-camiseta-cinza.png",
+      "category": "Retratos e streaming",
+      "section": "retratos",
+      "description": "Retrato com óculos e camiseta cinza, em ambiente interno; origem e tratamento não confirmados.",
+      "provenance": "nao_verificado",
       "sha": "2a55509a2d22b751759164c1d9c01ffc00ccc493",
-      "size": 1578985
+      "size": 1578985,
+      "previous_paths": [
+        "fotos/eduardo-carvalho-n00ki5-acervo-referencia-03.png"
+      ],
+      "original_name": "file_000000008f8c820eba2b1274d98c61c0.png"
     },
     {
-      "old": "file_000000009e44820ea213275c3d66aa0d(1)(1).png",
-      "path": "fotos/eduardo-carvalho-n00ki5-acervo-referencia-04.png",
-      "category": "Referências de tratamento não confirmado",
-      "description": "Imagem fornecida para o acervo; classificação visual e procedência pendentes.",
+      "path": "fotos/pessoais/academia/eduardo-carvalho-n00ki5-selfie-academia-preto-e-branco-em-pe.png",
+      "category": "Academia",
+      "section": "academia",
+      "description": "Selfie em preto e branco, em pé na academia; origem e tratamento não confirmados.",
+      "provenance": "nao_verificado",
       "sha": "a8e241eb9b5271d38cfb736a1ba9f41000200a06",
-      "size": 1371718
+      "size": 1371718,
+      "previous_paths": [
+        "fotos/eduardo-carvalho-n00ki5-acervo-referencia-04.png"
+      ],
+      "original_name": "file_000000009e44820ea213275c3d66aa0d(1)(1).png"
     },
     {
-      "old": "file_00000000e5cc820e81ac056360964b49.png",
-      "path": "fotos/eduardo-carvalho-n00ki5-acervo-referencia-06.png",
-      "category": "Referências de tratamento não confirmado",
-      "description": "Imagem fornecida para o acervo; classificação visual e procedência pendentes.",
+      "path": "fotos/profissionais/conquistas/eduardo-carvalho-n00ki5-selfie-medalha-bsop-millions.png",
+      "category": "Conquistas e medalhas",
+      "section": "conquistas",
+      "description": "Selfie com medalha e moletom BSOP Millions; origem e tratamento não confirmados.",
+      "provenance": "nao_verificado",
       "sha": "f6add698cbfebbb2b9e52559dcba90d62c0b1035",
-      "size": 1971872
+      "size": 1971872,
+      "previous_paths": [
+        "fotos/eduardo-carvalho-n00ki5-acervo-referencia-06.png"
+      ],
+      "original_name": "file_00000000e5cc820e81ac056360964b49.png"
+    },
+    {
+      "path": "fotos/profissionais/eventos-ao-vivo/eduardo-carvalho-n00ki5-ccth-mesa-tratada-ia-edu047.png",
+      "category": "Poker presencial e eventos",
+      "section": "eventos",
+      "description": "Referência de poker presencial CCTH, derivada de IA e identificada como EDU-047; não é original documental.",
+      "provenance": "tratada_ia",
+      "sha": "3644c899057d0925f9a7ae2ee714f621bbbc439e",
+      "size": 3059392,
+      "previous_paths": [
+        "fotos/EDU-047_CCTH_DERIVADO_IA_PREFERIDO_2026-10-26.png"
+      ],
+      "original_name": "EDU-047_CCTH_DERIVADO_IA_PREFERIDO_2026-10-26.png"
+    },
+    {
+      "path": "fotos/pessoais/infancia-e-familia/eduardo-carvalho-n00ki5-infancia-retrato-sorrindo.jpg",
+      "category": "Infância e acervo familiar",
+      "section": "historico",
+      "description": "Retrato de infância sorrindo, fornecido pelo titular; data da fotografia não confirmada.",
+      "provenance": "registro_historico",
+      "sha": "18628c28e9dccb4eea1595e730089b8b5b5c392e",
+      "size": 76879,
+      "previous_paths": [
+        "fotos/IMG-20231229-WA0001.jpg"
+      ],
+      "original_name": "IMG-20231229-WA0001.jpg"
+    },
+    {
+      "path": "fotos/pessoais/infancia-e-familia/eduardo-carvalho-n00ki5-infancia-brinquedo-balanco.jpg",
+      "category": "Infância e acervo familiar",
+      "section": "historico",
+      "description": "Registro de infância junto a um balanço e brinquedo; data não confirmada.",
+      "provenance": "registro_historico",
+      "sha": "6f3f6a77737ffdf4b77c967c233cb191b9ccd636",
+      "size": 115494,
+      "previous_paths": [
+        "fotos/IMG-20231229-WA0004.jpg"
+      ],
+      "original_name": "IMG-20231229-WA0004.jpg"
+    },
+    {
+      "path": "fotos/pessoais/infancia-e-familia/eduardo-carvalho-n00ki5-infancia-duas-criancas-em-pe.jpg",
+      "category": "Infância e acervo familiar",
+      "section": "historico",
+      "description": "Registro histórico de duas crianças em pé, de mãos dadas; data não confirmada.",
+      "provenance": "registro_historico",
+      "sha": "a2cb54f1862823976337f4e2928d5e4d117aa037",
+      "size": 96374,
+      "previous_paths": [
+        "fotos/IMG-20231229-WA0005.jpg"
+      ],
+      "original_name": "IMG-20231229-WA0005.jpg"
+    },
+    {
+      "path": "fotos/pessoais/infancia-e-familia/eduardo-carvalho-n00ki5-infancia-duas-criancas-sentadas.jpg",
+      "category": "Infância e acervo familiar",
+      "section": "historico",
+      "description": "Registro histórico de duas crianças sentadas ao ar livre; data não confirmada.",
+      "provenance": "registro_historico",
+      "sha": "7fa89fca55748a35569d1adcde5790e7317ea835",
+      "size": 93618,
+      "previous_paths": [
+        "fotos/IMG-20231229-WA0006.jpg"
+      ],
+      "original_name": "IMG-20231229-WA0006.jpg"
+    },
+    {
+      "path": "fotos/pessoais/infancia-e-familia/eduardo-carvalho-n00ki5-infancia-crianca-no-colo.jpg",
+      "category": "Infância e acervo familiar",
+      "section": "historico",
+      "description": "Registro histórico de uma criança no colo de um adulto; data não confirmada.",
+      "provenance": "registro_historico",
+      "sha": "14bb51c00ad4ff2b14f950d86df525996b91671a",
+      "size": 86449,
+      "previous_paths": [
+        "fotos/IMG-20231229-WA0007.jpg"
+      ],
+      "original_name": "IMG-20231229-WA0007.jpg"
+    },
+    {
+      "path": "fotos/artes/ilustracoes/eduardo-carvalho-n00ki5-avatar-oculos-escuros-aro-dourado.webp",
+      "category": "Ilustrações e avatares",
+      "section": "ilustracoes",
+      "description": "Ilustração estilizada de perfil com óculos escuros e aro dourado; não é fotografia.",
+      "provenance": "ilustracao",
+      "sha": "4684a069ba835de8fd5df7091e2b111ebddd17dc",
+      "size": 160436,
+      "previous_paths": [
+        "fotos/IMG_20261111_011804_847.webp"
+      ],
+      "original_name": "IMG_20261111_011804_847.webp"
+    },
+    {
+      "path": "fotos/profissionais/eventos-ao-vivo/eduardo-carvalho-n00ki5-bsop-millions-mesa-luz-azul.jpg",
+      "category": "Poker presencial e eventos",
+      "section": "eventos",
+      "description": "Registro de poker em salão com sinalização BSOP Millions e iluminação azul; data e tratamento não confirmados.",
+      "provenance": "nao_verificado",
+      "sha": "b57ac9562a3957cd402a9f4a9ac1d1b391163c48",
+      "size": 269530,
+      "previous_paths": [
+        "fotos/Screenshot_20261129_020707_Instagram~2.jpg"
+      ],
+      "original_name": "Screenshot_20261129_020707_Instagram~2.jpg"
+    },
+    {
+      "path": "fotos/profissionais/eventos-ao-vivo/eduardo-carvalho-n00ki5-ksop-heads-up-edu060-tratada-ia.png",
+      "category": "Poker presencial e eventos",
+      "section": "eventos",
+      "description": "KSOP Heads-Up, conforme informação do titular. EDU-060, versão aprovada do Top 15, derivada de IA a partir da EDU-038 original.",
+      "provenance": "tratada_ia",
+      "sha": "c098a76e0b181249fb36ebc46dc947c1ae5eb59a",
+      "size": 2648876,
+      "previous_paths": [
+        "fotos/eduardo-carvalho-n00ki5-ksop-heads-up-edu060-tratada-ia.png"
+      ],
+      "original_name": "eduardo-carvalho-n00ki5-ksop-heads-up-edu060-tratada-ia.png"
+    },
+    {
+      "path": "fotos/pessoais/academia/eduardo-carvalho-n00ki5-selfie-academia-preto-e-branco-sentado.png",
+      "category": "Academia",
+      "section": "academia",
+      "description": "Selfie em preto e branco, sentado na academia; origem e tratamento não confirmados.",
+      "provenance": "nao_verificado",
+      "sha": "4a8e15d96d8f15c8861afedff07d2d6e36539e37",
+      "size": 2132562,
+      "previous_paths": [
+        "fotos/file_000000008ec4820e8164019792c9161f.png"
+      ],
+      "original_name": "file_000000008ec4820e8164019792c9161f.png"
+    }
+  ],
+  "backup_branch": "backup-organizacao-2026-11-29",
+  "counts": {
+    "input_images": 36,
+    "unique_images": 33,
+    "exact_duplicate_paths": 3
+  },
+  "duplicate_aliases": [
+    {
+      "path": "fotos/EDU-048_VERSAO_TRATADA_PREFERIDA_2026-10-26.png",
+      "retained_as": "fotos/profissionais/eventos-ao-vivo/eduardo-carvalho-n00ki5-torneio-poker-versao-tratada-edu048.png",
+      "sha": "e2a7e35dc1f4d59c90d1322ef7a4cf85ce8164c3"
+    },
+    {
+      "path": "fotos/EDU-052_RIO_POKER_TOUR_RETRATO_ANTIGO_TRATADO_IA_2026-10-31.png",
+      "retained_as": "fotos/profissionais/eventos-ao-vivo/eduardo-carvalho-n00ki5-rio-poker-tour-retrato-tratado-ia-edu052.png",
+      "sha": "7a4cff3f33251a4d572003566dd228a13e622eba"
+    },
+    {
+      "path": "fotos/IMG_20261107_182442_978.jpg",
+      "retained_as": "fotos/pessoais/infancia-e-familia/eduardo-carvalho-n00ki5-infancia-bicicleta.jpg",
+      "sha": "293e8d0aba4fe4f19d431d1acd825256555d4b0b"
     }
   ]
 }

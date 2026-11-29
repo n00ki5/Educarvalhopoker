@@ -1,6 +1,6 @@
 {
-  "version": 5,
-  "source_commit": "3aad52ab5bb0d523f5d217733b99103ef3a59573",
+  "version": 6,
+  "source_commit": "117bab034b4099d1607a6f2636d927ebf405db47",
   "attribution": "Arquivos selecionados pelo titular; sem verificação biométrica ou certificação documental.",
   "items": [
     {
@@ -165,20 +165,6 @@
         "fotos/profissionais/eventos-ao-vivo/eduardo-carvalho-n00ki5-rio-poker-tour-retrato-tratado-ia-edu052.png"
       ],
       "original_name": "EDU-052_RIO_POKER_TOUR_RETRATO_ANTIGO_TRATADO_IA_2026-10-31.png"
-    },
-    {
-      "path": "fotos/pessoais/academia/eduardo-carvalho-n00ki5-academia-foto.png",
-      "category": "Academia",
-      "section": "academia",
-      "description": "Registro de academia.",
-      "provenance": "tratada",
-      "sha": "22473be1fafef1ce73199ce190723ea68aa460e2",
-      "size": 915113,
-      "previous_paths": [
-        "fotos/eduardo-carvalho-n00ki5-academia-foto-editada.png",
-        "fotos/pessoais/academia/eduardo-carvalho-n00ki5-academia-foto-editada.png"
-      ],
-      "original_name": "foto_academia_edicao_fiel_v1_2x.png"
     },
     {
       "path": "fotos/artes/capas-e-publicacoes/eduardo-carvalho-n00ki5-capa-n00ki5-explica-analise-maos-edu046.png",
@@ -445,10 +431,10 @@
       "original_name": "file_000000008ec4820e8164019792c9161f.png"
     }
   ],
-  "backup_branch": "backup-organizacao-2026-11-29",
+  "backup_branch": "backup-retirada-academia-2026-11-29",
   "counts": {
     "input_images": 36,
-    "unique_images": 33,
+    "unique_images": 32,
     "exact_duplicate_paths": 3
   },
   "duplicate_aliases": [

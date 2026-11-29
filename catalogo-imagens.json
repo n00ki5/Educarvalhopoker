@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "source_commit": "660ee9588189ba5d8bdeacf12f0b3bead5c2b085",
+  "version": 2,
+  "source_commit": "aec9488dc6b9688062057c3513f5ad0fe974bdc5",
   "attribution": "Arquivos selecionados pelo titular; sem verificação biométrica ou certificação documental.",
   "items": [
     {
@@ -10,14 +10,6 @@
       "description": "Registro à mesa, com cartas e fichas; data e evento não confirmados.",
       "sha": "fab551fcd515ed04d529cbd07babc2c1a2a5bbf9",
       "size": 305612
-    },
-    {
-      "old": "EDU-038_10208(3).jpg",
-      "path": "fotos/eduardo-carvalho-n00ki5-torneio-poker-oculos-edu038.jpg",
-      "category": "Poker presencial",
-      "description": "Registro à mesa de poker, com óculos e fichas (EDU-038).",
-      "sha": "b182acf32d3d4e7724c10518fda96ab1ea767a81",
-      "size": 448426
     },
     {
       "old": "Screenshot_20261114_082738_Instagram~2.jpg",
@@ -39,25 +31,25 @@
       "old": "Screenshot_20261126_004429_Instagram.jpg",
       "path": "fotos/eduardo-carvalho-n00ki5-selfie-camiseta-preta-instagram.jpg",
       "category": "Retratos e registros pessoais",
-      "description": "Captura de publicação do perfil @educarvalhopoker: selfie no espelho, camiseta preta.",
-      "sha": "e9600c07ea84bb9dc3a3ffc4bba94321bbb05a95",
-      "size": 470442
+      "description": "Selfie no espelho, com camiseta preta, fornecida pelo titular.",
+      "sha": "2e6cccc02dde0f57a687fed73eab968459554317",
+      "size": 35444
     },
     {
       "old": "Screenshot_20261126_004436_Instagram.jpg",
       "path": "fotos/eduardo-carvalho-n00ki5-selfie-academia-instagram.jpg",
       "category": "Retratos e registros pessoais",
-      "description": "Captura de publicação do perfil @educarvalhopoker: selfie na academia.",
-      "sha": "cad574b7cb888067f8d39d65805a30090b69be5c",
-      "size": 614752
+      "description": "Selfie na academia, fornecida pelo titular.",
+      "sha": "396a8bb8aed1045e8023369da10787b6cc459394",
+      "size": 54216
     },
     {
       "old": "Screenshot_20261126_004742_Instagram.jpg",
       "path": "fotos/eduardo-carvalho-n00ki5-selfie-historica-captura-2023.jpg",
       "category": "Retratos e registros pessoais",
-      "description": "Captura de publicação de 23 de maio de 2023, fornecida para o acervo; autoria e identidade não verificadas independentemente.",
-      "sha": "90abcf108255f767ba434ad9e3aa7ede4dc9ebf6",
-      "size": 720714
+      "description": "Selfie histórica de regata cinza; publicação de 2023 segundo o registro anterior.",
+      "sha": "91f5e4f7bd30cb2c1c6d2bee2afbe0e9f2d8db42",
+      "size": 65738
     },
     {
       "old": "IMG_20261107_182442_825.jpg",
@@ -140,14 +132,6 @@
       "size": 1796499
     },
     {
-      "old": "Screenshot_20261110_175729_Instagram.jpg",
-      "path": "fotos/eduardo-carvalho-n00ki5-publicacao-trajetoria-poker-arte-ia.jpg",
-      "category": "Artes e publicações",
-      "description": "Captura de carrossel sobre trajetória profissional; publicação identificada como conteúdo de IA.",
-      "sha": "101582650936cf57dea14b1d8949b8cbb09f4831",
-      "size": 824670
-    },
-    {
       "old": "SLIDE_08.png",
       "path": "fotos/eduardo-carvalho-n00ki5-acervo-slide-08.png",
       "category": "Artes e publicações",
@@ -180,14 +164,6 @@
       "size": 2204296
     },
     {
-      "old": "file_00000000843c820e9455a6bc90b6b03b.png",
-      "path": "fotos/eduardo-carvalho-n00ki5-acervo-referencia-02.png",
-      "category": "Referências de tratamento não confirmado",
-      "description": "Imagem fornecida para o acervo; classificação visual e procedência pendentes.",
-      "sha": "20c03b8c68f303204eb5c1e3bf20329f3c4320a7",
-      "size": 1489993
-    },
-    {
       "old": "file_000000008f8c820eba2b1274d98c61c0.png",
       "path": "fotos/eduardo-carvalho-n00ki5-acervo-referencia-03.png",
       "category": "Referências de tratamento não confirmado",
@@ -202,14 +178,6 @@
       "description": "Imagem fornecida para o acervo; classificação visual e procedência pendentes.",
       "sha": "a8e241eb9b5271d38cfb736a1ba9f41000200a06",
       "size": 1371718
-    },
-    {
-      "old": "file_00000000d3a4820e8741e871914e2135.png",
-      "path": "fotos/eduardo-carvalho-n00ki5-acervo-referencia-05.png",
-      "category": "Referências de tratamento não confirmado",
-      "description": "Imagem fornecida para o acervo; classificação visual e procedência pendentes.",
-      "sha": "d686a51d8a82b9f5158e41f9e6b97c3003465ffb",
-      "size": 1792056
     },
     {
       "old": "file_00000000e5cc820e81ac056360964b49.png",

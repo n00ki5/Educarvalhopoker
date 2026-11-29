@@ -1,6 +1,6 @@
 {
-  "version": 3,
-  "source_commit": "f9050405004dde874310b974d660b035fa05241a",
+  "version": 4,
+  "source_commit": "6262cd4e6893aea5abe56f6f71365d7fac05a349",
   "attribution": "Arquivos selecionados pelo titular; sem verificação biométrica ou certificação documental.",
   "items": [
     {
@@ -125,7 +125,7 @@
       "path": "fotos/profissionais/eventos-ao-vivo/eduardo-carvalho-n00ki5-torneio-poker-versao-tratada-edu048.png",
       "category": "Poker presencial e eventos",
       "section": "eventos",
-      "description": "Versão tratada EDU-048, identificada no acervo; não apresentar como original documental.",
+      "description": "Registro à mesa de poker — versão editada (EDU-048).",
       "provenance": "tratada",
       "sha": "e2a7e35dc1f4d59c90d1322ef7a4cf85ce8164c3",
       "size": 2226957,
@@ -136,15 +136,16 @@
       "original_name": "EDU-048_VERSAO_TRATADA_PREFERIDA_2026-10-26.png"
     },
     {
-      "path": "fotos/profissionais/eventos-ao-vivo/eduardo-carvalho-n00ki5-rio-poker-tour-mesa-tratada-ia-edu051.png",
+      "path": "fotos/profissionais/eventos-ao-vivo/eduardo-carvalho-n00ki5-rio-poker-tour-mesa-editada-edu051.png",
       "category": "Poker presencial e eventos",
       "section": "eventos",
-      "description": "Referência histórica Rio Poker Tour tratada por IA (EDU-051, conforme identificação do arquivo).",
+      "description": "Rio Poker Tour — registro de mesa, versão editada (EDU-051).",
       "provenance": "tratada_ia",
       "sha": "54fae47767a6210c1b6ca2f47cf0848675f0c13f",
       "size": 1887405,
       "previous_paths": [
-        "fotos/eduardo-carvalho-n00ki5-rio-poker-tour-mesa-tratada-ia-edu051.png"
+        "fotos/eduardo-carvalho-n00ki5-rio-poker-tour-mesa-tratada-ia-edu051.png",
+        "fotos/profissionais/eventos-ao-vivo/eduardo-carvalho-n00ki5-rio-poker-tour-mesa-tratada-ia-edu051.png"
       ],
       "original_name": "EDU-051_RIO_POKER_TOUR_MESA_ANTIGA_TRATADA_IA_2026-10-31.png"
     },
@@ -152,7 +153,7 @@
       "path": "fotos/profissionais/eventos-ao-vivo/eduardo-carvalho-n00ki5-rio-poker-tour-retrato-tratado-ia-edu052.png",
       "category": "Poker presencial e eventos",
       "section": "eventos",
-      "description": "Retrato histórico Rio Poker Tour tratado por IA (EDU-052, conforme identificação do arquivo).",
+      "description": "Rio Poker Tour — retrato de arquivo, versão editada (EDU-052).",
       "provenance": "tratada_ia",
       "sha": "7a4cff3f33251a4d572003566dd228a13e622eba",
       "size": 2113555,
@@ -166,7 +167,7 @@
       "path": "fotos/pessoais/academia/eduardo-carvalho-n00ki5-academia-foto-editada.png",
       "category": "Academia",
       "section": "academia",
-      "description": "Imagem de academia identificada como versão editada; método de edição não confirmado.",
+      "description": "Registro de academia — versão editada.",
       "provenance": "tratada",
       "sha": "22473be1fafef1ce73199ce190723ea68aa460e2",
       "size": 915113,
@@ -306,15 +307,16 @@
       "original_name": "file_00000000e5cc820e81ac056360964b49.png"
     },
     {
-      "path": "fotos/profissionais/eventos-ao-vivo/eduardo-carvalho-n00ki5-ccth-mesa-tratada-ia-edu047.png",
+      "path": "fotos/profissionais/eventos-ao-vivo/eduardo-carvalho-n00ki5-ccth-mesa-editada-edu047.png",
       "category": "Poker presencial e eventos",
       "section": "eventos",
-      "description": "Referência de poker presencial CCTH, derivada de IA e identificada como EDU-047; não é original documental.",
+      "description": "CCTH — referência visual de poker presencial, versão editada (EDU-047).",
       "provenance": "tratada_ia",
       "sha": "3644c899057d0925f9a7ae2ee714f621bbbc439e",
       "size": 3059392,
       "previous_paths": [
-        "fotos/EDU-047_CCTH_DERIVADO_IA_PREFERIDO_2026-10-26.png"
+        "fotos/EDU-047_CCTH_DERIVADO_IA_PREFERIDO_2026-10-26.png",
+        "fotos/profissionais/eventos-ao-vivo/eduardo-carvalho-n00ki5-ccth-mesa-tratada-ia-edu047.png"
       ],
       "original_name": "EDU-047_CCTH_DERIVADO_IA_PREFERIDO_2026-10-26.png"
     },
@@ -410,15 +412,16 @@
       "original_name": "Screenshot_20261129_020707_Instagram~2.jpg"
     },
     {
-      "path": "fotos/profissionais/eventos-ao-vivo/eduardo-carvalho-n00ki5-ksop-heads-up-edu060-tratada-ia.png",
+      "path": "fotos/profissionais/eventos-ao-vivo/eduardo-carvalho-n00ki5-ksop-heads-up-edu060-editada.png",
       "category": "Poker presencial e eventos",
       "section": "eventos",
-      "description": "KSOP Heads-Up, conforme informação do titular. EDU-060, versão aprovada do Top 15, derivada de IA a partir da EDU-038 original.",
+      "description": "KSOP — torneio de Heads-Up, retrato à mesa de poker (EDU-060).",
       "provenance": "tratada_ia",
       "sha": "c098a76e0b181249fb36ebc46dc947c1ae5eb59a",
       "size": 2648876,
       "previous_paths": [
-        "fotos/eduardo-carvalho-n00ki5-ksop-heads-up-edu060-tratada-ia.png"
+        "fotos/eduardo-carvalho-n00ki5-ksop-heads-up-edu060-tratada-ia.png",
+        "fotos/profissionais/eventos-ao-vivo/eduardo-carvalho-n00ki5-ksop-heads-up-edu060-tratada-ia.png"
       ],
       "original_name": "eduardo-carvalho-n00ki5-ksop-heads-up-edu060-tratada-ia.png"
     },
@@ -458,5 +461,6 @@
       "retained_as": "fotos/pessoais/infancia-e-familia/eduardo-carvalho-n00ki5-infancia-bicicleta.jpg",
       "sha": "293e8d0aba4fe4f19d431d1acd825256555d4b0b"
     }
-  ]
+  ],
+  "editorial_note": "Na galeria, versões editadas são identificadas de forma neutra. A procedência técnica permanece registrada neste catálogo."
 }
